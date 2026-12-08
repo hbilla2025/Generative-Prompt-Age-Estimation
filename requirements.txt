@@ -1,0 +1,11 @@
+torch==2.14.1
+transformers==5.24.1
+sympy==1.14.0
+accelerate
+scikit-learn
+sentencepiece
+numpy
+pandas
+scipy
+Pillow
+tqdm
